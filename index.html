@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHarvest 2050</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>EcoHarvest 2050</h1>
+            <p>Equilibre o lucro com a saúde do planeta</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-card">Moedas: <span id="money">100</span></div>
+            <div class="stat-card">Produção: <span id="production">0</span>%</div>
+            <div class="stat-card">Ambiente: <span id="environment">100</span>%</div>
+        </section>
+
+        <main class="farm-area">
+            <div id="farm-plot" class="plot">🌱</div>
+        </main>
+
+        <section class="controls">
+            <button onclick="harvest()">Colher Safra</button>
+            <button onclick="buyTech('bio')">Biofertilizante ($50)</button>
+            <button onclick="buyTech('solar')">Energia Solar ($150)</button>
+            <button onclick="buyTech('drone')">Drones de Precisão ($300)</button>
+        </section>
+
+        <div id="message"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
